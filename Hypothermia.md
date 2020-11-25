@@ -10,3 +10,13 @@ Keeping warm while away from a campfire will require the player to make use of f
 * Stage 6 (warmth between -1680 and -1440): slowness 4, weakness 2, and mining fatigue 2. 
 * Stage 7 (warmth between -1920 and -1680): slowness 5, weakness 3, mining fatigue 3, and blindness 1. 
 * Stage 8 (warmth less than -1920, death stage): slowness 5, weakness 3, mining fatigue 3, blindness 1, and wither 3. 
+
+## Biome Breakdown of Hypothermia effects
+### Lush Taiga (level 1)
+Players in the Lush Taiga (the spawn biome) will only experience hypothermia when they are in water. 
+### Frozen Forest (level 2)
+Players in the Frozen Forest will lose 6 warmth per second, this can be fully negated with a full set of fur armour and holding two warm items. 
+### Mountains (level 3)
+Players in the Mountains will lose 12 warmth per second, the same warmth that a standard campfire gives the player. Standing near a campfire will fully negate the cooling, and wearing a full set of fur armour will slowly warm the player. 
+### Glaciers (level 4)
+Players in the glacier will lose 12 warmth per second, like the mountains. Unlike the mountains, regular campfires will not work and instead, the player must use soul campfires for warmth. Soul campfires are crafted by placing a regular campfire and an Animal Soul in a shapeless crafting recipe. Refer to the [Hunting]() page for more information on Animal Souls.
