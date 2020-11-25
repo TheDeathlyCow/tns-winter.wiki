@@ -1,0 +1,5 @@
+Hypothermia is a new system that players must manage. Going certain places and doing certain things will cause the player to become colder, experiencing increasing effects and eventually death. The primary way of warming up is to be near a campfire. Setting yourself on fire will work too, but it's a much more risky move as natural regeneration is turned off. Sleeping in a bed near a campfire will also provide additional warmth.<br>
+Keeping warm while away from a campfire will require the player to make use of fur armour, obtained from [hunting](). Holding "warm items", such as torches and lava buckets, will also provide some warmth. The Fox and Bear [Animal Totems]() will also provide temporary immunity from the cold. 
+## Stages of Hypothermia
+* Stage 0 (warmth between -240 and 0): no side effects. 
+* Stage 0 (warmth between -240 and 0): no side effects. 
