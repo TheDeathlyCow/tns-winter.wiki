@@ -7,4 +7,4 @@ Animal totems are special abilities players can use once every 10-30 minutes for
 * **Fox Totem**: Gives the player speed 3 for 1 minute and invisibility 2 for 30 seconds. While the player is invisible, they are immune to hypothermia (10 minute cooldown).
 * **Wolf Totem**: Gives the player strength 2 for 1 minute and summons a pack of tamed wolf spirits at the player if there are no other players within a thirty block radius (10 minute cooldown). 
 * **Raven Totem**: Allows the player to use any of the other totems (except the Polar Bear Totem) once. Once they are used the player must return to the totem pole and refresh the ability (10 minute cooldown). Does not include any passive abilities from the other totems.
-* **Polar Bear Totem**: Fully heals the player, restores their hunger, and grants absorption. Passively keeps the player warm if they have full saturation (10 minute cooldown).
+* **Polar Bear Totem**: Fully heals the player, restores their hunger, and grants absorption. Passively keeps the player warm if they have full saturation. Can be kept in addition to any other totem (except the Raven Totem) (10 minute cooldown).
