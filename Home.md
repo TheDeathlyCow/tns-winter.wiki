@@ -2,8 +2,8 @@ Welcome to the tns-winter wiki!
 
 ## Survival Guide
 * [Hypothermia](https://github.com/TheDeathlyCow/tns-winter/wiki/Hypothermia)
-* [Hunting and Fishing]()
-* [Crafting and Brewing]()
-* [Survival Changes]()
-* [Animal Totems]()
-* [Favour and Tasks]()
+* [Hunting and Fishing](https://github.com/TheDeathlyCow/tns-winter/wiki/Hunting-and-Fishing)
+* [Crafting and Brewing](https://github.com/TheDeathlyCow/tns-winter/wiki/Crafting-and-Brewing)
+* [Survival Changes](https://github.com/TheDeathlyCow/tns-winter/wiki/Survival-Changes)
+* [Animal Totems](https://github.com/TheDeathlyCow/tns-winter/wiki/Animal-Totems)
+* [Favour and Tasks](https://github.com/TheDeathlyCow/tns-winter/wiki/Favour-and-Tasks)
