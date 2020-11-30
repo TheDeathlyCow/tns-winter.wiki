@@ -19,4 +19,4 @@ Players in the Frozen Forest will lose 6 warmth per second, this can be fully ne
 ### Mountains (level 3)
 Players in the Mountains will lose 12 warmth per second, the same warmth that a standard campfire gives the player. Standing near a campfire will fully negate the cooling, and wearing a full set of fur armour will slowly warm the player. 
 ### Glaciers (level 4)
-Players in the glacier will lose 12 warmth per second, like the mountains. Unlike the mountains, regular campfires will not work and instead, the player must use soul campfires for warmth. Soul campfires are crafted by placing a regular campfire and an Animal Soul in a shapeless crafting recipe. Refer to the [Hunting]() page for more information on Animal Souls.
+Players in the glacier will lose 12 warmth per second, like the mountains. Unlike the mountains, regular campfires will not work and instead, the player must use soul campfires for warmth. Soul campfires are crafted by placing a regular campfire and an Animal Soul in a shapeless crafting recipe. Refer to the [Hunting]() page for more information on Animal Souls. Players must stand closer to soul campfires to get warmth from them.
