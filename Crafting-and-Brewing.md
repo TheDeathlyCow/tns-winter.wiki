@@ -20,3 +20,6 @@ Cauldrons must be full of water to craft items.
 However many arrows you put into the stack will the same number you get back.
 ### Tipped Arrows
 * Arrows + Splash Potion of Poison => Arrows of Poison
+* Arrows + Splash Potion of Harming (Instant Damage I) => Arrows of Harming (Instant Damage I) 
+* Arrows + Splash Potion of Harming (Instant Damage II) => Arrows of Harming (Instant Damage II) 
+* Arrows + Minor Potion of Speed => Arrows of Swiftness
