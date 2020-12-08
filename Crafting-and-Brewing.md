@@ -15,3 +15,8 @@ Cauldrons must be full of water to craft items.
 * 1 Water Bottle + 4 Poppy => Splash Potion of Poison
 * 1 Water Bottle + 4 Spider Eye => Splash Potion of Harming
 * 1 Water Bottle + 1 Fermented Spider Eye => Strong Potion of Harming
+
+# Fletching Table
+However many arrows you put into the stack will the same number you get back.
+### Tipped Arrows
+* Arrows + Splash Potion of Poison => Arrows of Poison
