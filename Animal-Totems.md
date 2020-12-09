@@ -17,6 +17,10 @@ This totem has a 10-minute cooldown.
 * Level 3: Gives the player luck 2 for two minutes and water breathing for five minutes.
 
 ### Totem of the Rabbit
+This totem has a 10-minute cooldown.
+* Level 1: Gives the player jump boost 2 and speed 3 for one minute. Gives all entities within 30 blocks (except the player using the totem) glowing for one minute.
+* Level 2: Gives the player jump boost 2 and speed 3 for one minute. Gives all entities within 30 blocks (except the player using the totem) glowing for one minute. Gives the player an enchanted book, enchanted with 10 levels of experience. This does not cost the player any experience points.
+* Level 3: Gives the player jump boost 2 and speed 3 for one minute. Gives all entities within 30 blocks (except the player using the totem) glowing for one minute. Gives the player an enchanted book, enchanted with 25 levels of experience. This does not cost the player any experience points.
 ## Totem List
 * **Bee Totem**: Gives the player haste 2 for 2 minutes and a chest full of materials for building, most of which cannot be obtained from the map itself (30 minute cooldown).
 * **Fish Totem**: Gives the player luck 2 for 2 minutes and water breathing for 5 minutes. Passively makes the player immune to frost damage in water (10 minute cooldown). 
