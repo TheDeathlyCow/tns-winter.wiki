@@ -4,10 +4,19 @@ Animal totems are special abilities players can use once every 10-30 minutes for
 
 # Totem List
 ### Totem of the Bee
-This totem has a 30 minute cooldown.
+This totem has a 30-minute cooldown.
 * Level 1: Gives the player a chest of 16 of every type of log.
 * Level 2: Gives the player a chest of 16 of every type of log and haste 2 for two minutes.
 * Level 3: Gives the player a chest of lots of building materials and haste 2 for two minutes.
+
+### Totem of the Fish
+This totem has a 10-minute cooldown.
+* Passive (applies to levels 1-3): makes the player immune to hypothermia while swimming.
+* Level 1: Gives the player water breathing for five minutes.
+* Level 2: Gives the player luck 1 for two minutes and water breathing for five minutes.
+* Level 3: Gives the player luck 2 for two minutes and water breathing for five minutes.
+
+### Totem of the Rabbit
 ## Totem List
 * **Bee Totem**: Gives the player haste 2 for 2 minutes and a chest full of materials for building, most of which cannot be obtained from the map itself (30 minute cooldown).
 * **Fish Totem**: Gives the player luck 2 for 2 minutes and water breathing for 5 minutes. Passively makes the player immune to frost damage in water (10 minute cooldown). 
