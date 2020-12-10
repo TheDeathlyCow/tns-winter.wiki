@@ -45,4 +45,4 @@ This totem allows the player to use any of the above totems at will. However, ea
 This totem has a 10-minute cooldown. It is found in the Glaciers at the coordinates `X Y Z`.
 * Level 1: Provides the player with 15 seconds of regeneration 1 and absorption 1.
 * Level 2: Provides the player with 30 seconds of regeneration 2 and absorption 2.
-* Level 3: Provides the player with 30 seconds of regeneration 2 and absorption 2. Passively warms the player when their hunger is full.
+* Level 3: Provides the player with 30 seconds of regeneration 2 and absorption 2 and 60 seconds of resistance 2. Passively warms the player when their hunger is full.
