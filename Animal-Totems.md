@@ -30,10 +30,19 @@ This totem has a 10-minute cooldown. It is found in the Frozen Forest at the coo
 
 ### Totem of the Wolf
 This totem has a 10-minute cooldown. It is found in the Frozen Forest at the coordinates `X Y Z`.
-* Level 1:
+* Level 1: Gives the player strength 2 for 60 seconds.
+* Level 2: Gives the player strength 2 for 60 seconds. If there are no other players within 30 blocks, then a pack of 4 wolf spirits loyal to the player will be summoned at the player's location. After two minutes, the wolves return to the Great River of the Sky.
+* Level 3: Gives the player strength 2 for 60 seconds. If there are no other players within 30 blocks, then a pack of 4 wolf spirits loyal to the player will be summoned at the player's location. These wolves will have strength 2, resistance 1, fire resistance 1, and regeneration 2.  After two minutes, the wolves return to the Great River of the Sky.
 
+### Totem of the Raven
+This totem has a 10-minute cooldown. It is found in the Glaciers at the coordinates `X Y Z`. <br>
+This totem allows the player to use any of the above totems at will. However, each totem can be used a limited number of times before the player must refresh their totem at the totem pole. This totem does not include any of the passives of the other totems, but it does respect the levels you have acquired on those totems. 
+* Level 1: Each totem can be used 1 time.
+* Level 2: Each totem can be used 2 times.
+* Level 3: Each totem can be used 3 times.
 
-
-* **Wolf Totem**: Gives the player strength 2 for 1 minute and summons a pack of tamed wolf spirits at the player if there are no other players within a thirty block radius (10 minute cooldown). 
-* **Raven Totem**: Allows the player to use any of the other totems (except the Polar Bear Totem) once. Once they are used the player must return to the totem pole and refresh the ability (10 minute cooldown). Does not include any passive abilities from the other totems.
-* **Polar Bear Totem**: Fully heals the player, restores their hunger, and grants absorption. Passively keeps the player warm if they have full saturation (10 minute cooldown).
+### Totem of the Polar Bear
+This totem has a 10-minute cooldown. It is found in the Glaciers at the coordinates `X Y Z`.
+* Level 1: Provides the player with 15 seconds of regeneration 1 and absorption 1.
+* Level 2: Provides the player with 30 seconds of regeneration 2 and absorption 2.
+* Level 3: Provides the player with 30 seconds of regeneration 2 and absorption 2. Passively warms the player when their hunger is full.
