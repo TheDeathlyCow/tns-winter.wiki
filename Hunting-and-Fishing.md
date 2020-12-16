@@ -14,3 +14,8 @@ In order for animals to drop most useful items, they must be killed by a player.
 * Squid have a 3% chance of dropping an animal soul, in addition to their regular drops.
 * Wolves will drop 0-2 Fur and have a 7% chance of dropping an Animal Soul.
 * Wolf Spirits will always drop 1 Animal Soul.
+
+## Animal Souls
+Animal souls are renamed nether stars used in a couple of special crafting recipes. Primarily, they can be used to craft Soul Campfires, which provide more warmth than standard campfires (but at a reduced range), and also will work in the Glaciers where standard campfires will not. They can also be used to craft Lodestones. The shaped crafting recipe for a lodestone can be seen below:
+![Minecraft Shaped Crafting recipe. Top row: stone, iron ingot, stone. Middle row: iron ingot, animal soul, iron ingot. Bottom row: stone, iron ingot, stone. Result is 1 Lodestone.](https://gyazo.com/03e7dd8ba8225ae33b77deedae2810e6)
+# Fishing
