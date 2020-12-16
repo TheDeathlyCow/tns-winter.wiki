@@ -8,8 +8,8 @@ Keeping warm while away from a campfire will require the player to make use of f
 * Stage 4 (warmth between -1200 and -960): slowness 2 and weakness 1. 
 * Stage 5 (warmth between -1440 and -1200): slowness 3, weakness 1, and mining fatigue 1. 
 * Stage 6 (warmth between -1680 and -1440): slowness 4, weakness 2, and mining fatigue 2. 
-* Stage 7 (warmth between -1920 and -1680): slowness 5, weakness 3, mining fatigue 3, and blindness 1. 
-* Stage 8 (warmth less than -1920, death stage): slowness 5, weakness 3, mining fatigue 3, blindness 1, and wither 3. 
+* Stage 7 (warmth between -1920 and -1680): slowness 5, weakness 3, mining fatigue 3, and blindness 1. You will also hear your heartbeat.
+* Stage 8 (warmth less than -1920, death stage): slowness 5, weakness 3, mining fatigue 3, blindness 1, and wither 3. You will also hear your heartbeat.
 
 ## Biome Breakdown of Hypothermia effects
 ### Lush Taiga (level 1)
