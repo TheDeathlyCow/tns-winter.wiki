@@ -2,7 +2,14 @@ Outlined below is a complete guide to all crafting recipes added by this datapac
 
 # Cauldron
 Cauldrons must be full of water to craft items.
+### Wool Armour
+Wool armour provides warmth protection, but no armour protection at all. It can only be crafted using wool that can appear on naturally spawning sheep (white, brown, light grey, grey, black, and pink).
+* 5 Wool => 1 Wool Helmet
+* 8 Wool => 1 Wool Chestplate
+* 7 Wool => 1 Wool Leggings
+* 4 Wool => 1 Wool Boots
 ### Fur Armour
+Fur armour provides warmth protection, and has the same armour stats as Chain Armour.
 * 5 Fur => 1 Fur Helmet
 * 8 Fur => 1 Fur Chestplate
 * 7 Fur => 1 Fur Leggings
