@@ -1,4 +1,4 @@
-Outlined below is a complete guide to all crafting recipes added by this datapack. Items are crafted by placing the required onto (or into in the case of the cauldron) the required crafting table/block. The numbers specified in each of the below recipes MUST be exact.
+Outlined below is a complete guide to all crafting recipes added by this datapack. Items are crafted by placing the required onto (or into in the case of the cauldron) the required crafting table/block. The numbers specified in each of the below recipes MUST be exact or the crafting attempt will fail.
 
 # Cauldron
 Cauldrons must be full of water to craft items.
