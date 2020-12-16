@@ -1,1 +1,1 @@
-Dead link or incomplete article? Raise an issue at (https://github.com/TheDeathlyCow/tns-winter/issues)[https://github.com/TheDeathlyCow/tns-winter/issues].
+Dead link or incomplete article? Raise an issue at https://github.com/TheDeathlyCow/tns-winter/issues
