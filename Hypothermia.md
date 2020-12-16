@@ -1,5 +1,5 @@
 Hypothermia is a new system that players must manage. Going certain places and doing certain things will cause the player to become colder, experiencing increasing effects and eventually death. The primary way of warming up is to be near a campfire. Setting yourself on fire will work too, but it's a much more risky move as natural regeneration is turned off. Sleeping in a bed near a campfire will also provide additional warmth.<br>
-Keeping warm while away from a campfire will require the player to make use of fur armour, obtained from [hunting](). Holding "warm items", such as torches and lava buckets, will also provide some warmth. The Fox and Bear [Animal Totems]() will also provide temporary immunity from the cold. 
+Keeping warm while away from a campfire will require the player to make use of fur armour, obtained from [hunting](https://github.com/TheDeathlyCow/tns-winter/wiki/Hunting). Holding "warm items", such as torches and lava buckets, will also provide some warmth. The Fox and Bear [Animal Totems](https://github.com/TheDeathlyCow/tns-winter/wiki/Animal-Totems) also provide some protection from the cold. 
 ## Stages of Hypothermia
 * Stage 0 (warmth between -240 and 0): no side effects. 
 * Stage 1 (warmth between -480 and -240): slowness 1. 
@@ -13,10 +13,10 @@ Keeping warm while away from a campfire will require the player to make use of f
 
 ## Biome Breakdown of Hypothermia effects
 ### Lush Taiga (level 1)
-Players in the Lush Taiga (the spawn biome) will only experience hypothermia when they are in water. 
+Players in the Lush Taiga (the spawn biome) will only experience hypothermia when they are in water, unless they have the Fish totem. 
 ### Frozen Forest (level 2)
 Players in the Frozen Forest will lose 6 warmth per second, this can be fully negated with a full set of fur armour and holding two warm items. 
 ### Mountains (level 3)
 Players in the Mountains will lose 12 warmth per second, the same warmth that a standard campfire gives the player. Standing near a campfire will fully negate the cooling, and wearing a full set of fur armour will slowly warm the player. 
 ### Glaciers (level 4)
-Players in the glacier will lose 12 warmth per second, like the mountains. Unlike the mountains, regular campfires will not work and instead, the player must use soul campfires for warmth. Soul campfires are crafted by placing a regular campfire and an Animal Soul in a shapeless crafting recipe. Refer to the [Hunting]() page for more information on Animal Souls. Players must stand closer to soul campfires to get warmth from them.
+Players in the glacier will lose 18 warmth per second. Unlike other biomes, regular campfires will not work and instead, the player must use soul campfires for warmth. Soul campfires are crafted by placing a regular campfire and an Animal Soul in a shapeless crafting recipe. Refer to the [Hunting](https://github.com/TheDeathlyCow/tns-winter/wiki/Hunting) page for more information on Animal Souls. Players must stand closer to soul campfires to get warmth from them.
