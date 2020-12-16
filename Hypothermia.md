@@ -15,8 +15,8 @@ Keeping warm while away from a campfire will require the player to make use of w
 ### Lush Taiga (level 1)
 Players in the Lush Taiga (the spawn biome) will only experience hypothermia when they are in water, unless they have the Fish totem. 
 ### Frozen Forest (level 2)
-Players in the Frozen Forest will lose 6 warmth per second, this can be fully negated with a full set of fur armour and holding two warm items. 
+Players in the Frozen Forest will lose 8 warmth per second, this can be fully negated with a full set of wool, fur, or Netherite armour and holding two warm items. 
 ### Mountains (level 3)
-Players in the Mountains will lose 12 warmth per second, the same warmth that a standard campfire gives the player. Standing near a campfire will fully negate the cooling, and wearing a full set of fur armour will slowly warm the player. 
+Players in the Mountains will lose 12 warmth per second, the same warmth that a standard campfire gives the player. Standing near a campfire will fully negate the cooling, and wearing a full set of wool, fur, or Netherite armour will slowly warm the player. 
 ### Glaciers (level 4)
 Players in the glacier will lose 18 warmth per second. Unlike other biomes, regular campfires will not work and instead, the player must use soul campfires for warmth. Soul campfires are crafted by placing a regular campfire and an Animal Soul in a shapeless crafting recipe. Refer to the [Hunting](https://github.com/TheDeathlyCow/tns-winter/wiki/Hunting-and-Fishing) page for more information on Animal Souls. Players must stand closer to soul campfires to get warmth from them.
