@@ -7,3 +7,4 @@ Welcome to the tns-winter wiki!
 * [Survival Changes](https://github.com/TheDeathlyCow/tns-winter/wiki/Survival-Changes)
 * [Animal Totems](https://github.com/TheDeathlyCow/tns-winter/wiki/Animal-Totems)
 * [Favour and Tasks](https://github.com/TheDeathlyCow/tns-winter/wiki/Favour-and-Tasks)
+* [Dungeons](https://github.com/TheDeathlyCow/tns-winter/wiki/Dungeons)
