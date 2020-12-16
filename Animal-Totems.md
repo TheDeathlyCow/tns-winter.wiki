@@ -1,4 +1,4 @@
-Animal totems are special abilities players can use once every 10-30 minutes for a small boost or power-up. Players can use their totem by running the command `/trigger AnimalTotem` after the "Your Totem is ready!" message appears in chat. Each totem has 3 levels to it, and are upgraded using [Favour]()
+Animal totems are special abilities players can use once every 10-30 minutes for a small boost or power-up. Players can use their totem by running the command `/trigger AnimalTotem` after the "Your Totem is ready!" message appears in chat, or by double-tapping shift. Each totem has 3 levels to it, and are upgraded using [Favour]()
 
 
 
@@ -36,7 +36,8 @@ This totem has a 10-minute cooldown. It is found in the Frozen Forest at the coo
 
 ### Totem of the Raven
 This totem has a 10-minute cooldown. It is found in the Glaciers at the coordinates `774 112 -1372`. <br>
-This totem allows the player to use any of the above totems at will. However, each totem can be used a limited number of times before the player must refresh their totem at the totem pole. This totem does not include any of the passives of the other totems, but it does respect the levels you have acquired on those totems. 
+This totem allows the player to use any of the above totems at will. However, each totem can be used a limited number of times before the player must refresh their totem at the totem pole. This totem does not include any of the passives of the other totems, but it does respect the levels you have acquired on those totems. <br>
+If a player attempts to use a totem that is not in the list, nothing will happen and the cooldown will be reset.
 * Level 1: Each totem can be used 1 time.
 * Level 2: Each totem can be used 2 times.
 * Level 3: Each totem can be used 3 times.
