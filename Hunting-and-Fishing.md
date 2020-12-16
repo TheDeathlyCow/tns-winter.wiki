@@ -1,1 +1,16 @@
-This datapack makes seer
+This datapack makes several changes to animals and fishing that encourage hunting.  
+
+# Hunting
+## Spawning
+Cows and pigs will not spawn anywhere in the map. Leather must instead be obtained by tanning fur in the crafting table by placing 2 fur into a shapeless crafting recipe.
+## Loot tables
+In order for animals to drop most useful items, they must be killed by a player. These loot table changes often will be affected by the Luck attribute and status effect. More specific changes to animal loot tables are as follows:
+* Chickens drop more feather but have a 30% chance of dropping chicken meat. Otherwise, they will drop 1-3 bones. Chickens have a 3% chance of dropping an Animal Soul.
+* Cod and Salmon have a 1% chance of dropping an animal soul, in addition to their regular drops.
+* Foxes will drop either 1 Fox Meat (renamed Porkchop) or 1-2 Fur. Foxes have a 7% chance of dropping an Animal Soul.
+* Polar Bears will drop 2-3 Polar Beat Meat (renamed Beef) and 1-4 Fur. Polar Bears have a 12% chance of dropping an Animal Soul.
+* Rabbits will drop 1-2 Fur in place of Rabbit Hide and they have a 7% chance of dropping an animal soul, in addition to their regular drops.
+* Sheep will drop 0-1 mutton and have a 3% chance of dropping an Animal Soul. They will also drop their wool.
+* Squid have a 3% chance of dropping an animal soul, in addition to their regular drops.
+* Wolves will drop 0-2 Fur and have a 7% chance of dropping an Animal Soul.
+* Wolf Spirits will always drop 1 Animal Soul.
