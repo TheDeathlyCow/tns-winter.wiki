@@ -17,11 +17,15 @@ Fur armour provides warmth protection, and has the same armour stats as Chain Ar
 ### Potions
 * 1 Water Bottle + 4 Cornflower => 1 Minor Potion of Fire Resistance
 * 1 Water Bottle + 4 Oxeye Daisy => Minor Potion of Absorption
-* 1 Water Bottle + 8 Sweetberry => Minor Potion of Instant Health
+* 1 Water Bottle + 8 Sweetberry => Potion of Instant Health I
 * 1 Water Bottle + 2 Sugar => Minor Potion of Speed
 * 1 Water Bottle + 4 Poppy => Splash Potion of Poison
 * 1 Water Bottle + 4 Spider Eye => Splash Potion of Harming
 * 1 Water Bottle + 1 Fermented Spider Eye => Strong Potion of Harming
+* 1 Water Bottle + 16 kelp => Splash Potion of Weakness
+* 1 Water Bottle + 1 Phantom Membrane => Potion of Slow Falling
+* 1 Water Bottle + 4 Sunflower => Potion of Instant Health II
+* 1 Water Bottle + 4 Bone => Bone Broth (Provides Saturation V).
 
 # Fletching Table
 However many arrows you put into the stack will the same number you get back.
@@ -30,3 +34,7 @@ However many arrows you put into the stack will the same number you get back.
 * Arrows + Splash Potion of Harming (Instant Damage I) => Arrows of Harming (Instant Damage I) 
 * Arrows + Splash Potion of Harming (Instant Damage II) => Arrows of Harming (Instant Damage II) 
 * Arrows + Minor Potion of Speed => Arrows of Swiftness
+* Arrows + Splash Potion of Weakness => Arrows of Weakness
+* Arrows + Potion of Instant Health I => Arrows of Healing (Instant Health I)
+* Arrows + Potion of Instant Health II => Arrows of Healing (Instant Health II)
+* Arrows + Potion of Slow Falling => Arrows of Slow Falling
