@@ -3,7 +3,7 @@ Favour is a point system used by the event to upgrade your totems, and to purcha
 All tasks can be seen the Advancements menu, and advancements marked with a `*` are able to be repeated. 
 # Favour Shop
 To access the favour shop, type `/trigger FavourShop`. The favour shop has 2 pages, totem upgrades and cosmetic items for Season 6. 
-Each totem has 3 levels, and they will appear in the favour shop after you follow that totem. This means initially, the shop will be empty. See the [Animal Totems](https://github.com/TheDeathlyCow/tns-winter/wiki/Animal-Totems) page for more information on what each animal totem level provides. 
+Each totem has 3 levels, and they will appear in the favour shop after you follow that totem. This means initially, the shop will be empty. See the [Animal Totems](https://github.com/TheDeathlyCow/tns-winter/wiki/Animal-Totems) page for more information on what each animal totem level provides. Items that can be transferred to Season 6 must be registered with TheDeathlyCow in-game. Once registered, your item will appear under your name on the registry here: https://docs.google.com/spreadsheets/d/11v4Y1fY2NaWitUqecVYzVEFfSqTrE1QLDBzXsYwVNi4/ or https://bit.ly/33Isvdh (shortened link)
 <br><br>
 ### Totem level costs:
 * Bee Totem: 100; 500 Favour
@@ -14,9 +14,6 @@ Each totem has 3 levels, and they will appear in the favour shop after you follo
 * Raven Totem: 1000; 1000 Favour
 * Polar Bear Totem: 750; 1000 Favour
 <br><br>
-## Cosmetic Items
-Items that can be transferred to Season 6 must be registered with TheDeathlyCow in-game. Once registered, your item will appear under your name on the registry here: https://docs.google.com/spreadsheets/d/11v4Y1fY2NaWitUqecVYzVEFfSqTrE1QLDBzXsYwVNi4/ or https://bit.ly/33Isvdh (shortened link).
-## Totem upgrades
 ### The cosmetic item costs:
 * Custom name tag: 1000 Favour
 * Banner Pattern 'Skull': 1000 Favour
