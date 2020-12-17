@@ -15,8 +15,8 @@ Fur armour provides warmth protection, and has the same armour stats as Chain Ar
 * 7 Fur => 1 Fur Leggings
 * 4 Fur => 1 Fur Boots
 ### Potions
-* 1 Water Bottle + 4 Azure Bluet => 1 Potion of Regeneration
-* 1 Water Bottle + 4 Cornflower => 1 Minor Potion of Fire Resistance
+* 1 Water Bottle + 4 Azure Bluet => Potion of Regeneration
+* 1 Water Bottle + 4 Cornflower => Minor Potion of Fire Resistance
 * 1 Water Bottle + 4 Oxeye Daisy => Minor Potion of Absorption
 * 1 Water Bottle + 8 Sweetberry => Potion of Instant Health I
 * 1 Water Bottle + 2 Sugar => Minor Potion of Speed
@@ -27,6 +27,7 @@ Fur armour provides warmth protection, and has the same armour stats as Chain Ar
 * 1 Water Bottle + 1 Phantom Membrane => Potion of Slow Falling
 * 1 Water Bottle + 4 Sunflower => Potion of Instant Health II
 * 1 Water Bottle + 4 Bone => Bone Broth (Provides Saturation V).
+* 1 Water Bottle + 1 Regular Golden Apple => Potion of Regeneration II
 
 # Fletching Table
 However many arrows you put into the stack will the same number you get back.
