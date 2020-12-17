@@ -2,7 +2,7 @@ Favour is a point system used by the event to upgrade your totems, and to purcha
 <br>
 All tasks can be seen the Advancements menu, and advancements marked with a `*` are able to be repeated. 
 # Favour Shop
-To access the favour shop, type `/trigger FavourShop`. The favour shop has 2 pages, totem upgrades and cosmetic items for Season 6. 
+To access the favour shop, type `/trigger FavourShop`. The favour shop has 2 pages, totem upgrades and cosmetic items for Season 6. Items that can be transferred to Season 6 must be registered with TheDeathlyCow in-game. Once registered, your item will appear under your name on the registry here: https://docs.google.com/spreadsheets/d/11v4Y1fY2NaWitUqecVYzVEFfSqTrE1QLDBzXsYwVNi4/ or https://bit.ly/33Isvdh (shortened link).
 ## Totem upgrades
 Each totem has 3 levels, and they will appear in the favour shop after you follow that totem. This means initially, the shop will be empty. See the [Animal Totems](https://github.com/TheDeathlyCow/tns-winter/wiki/Animal-Totems) page for more information on what each animal totem level provides. 
 <br><br>
