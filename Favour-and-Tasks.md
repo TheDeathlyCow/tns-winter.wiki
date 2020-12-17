@@ -41,4 +41,4 @@ Each of the totems have one or more repeatable tasks you can complete for Favour
 # Hunting tasks
 Hunting tasks are not yet implemented.
 # Miscellaneous tasks
-Some of the other advancements grant favour. Crafting some items for the first time grant a small amount of favour, crossing the Mountains into the Frozen Forest and Glaciers also grants some favour. Completing [dungeons](https://github.com/TheDeathlyCow/tns-winter/wiki/Dungeons) also can grant a lot of favour. 
+Some of the other advancements grant favour. Crafting some items for the first time grant a small amount of favour, crossing the Mountains into the Frozen Forest and Glaciers also grants some favour. Completing [dungeons](https://github.com/TheDeathlyCow/tns-winter/wiki/Dungeons) grants a lot of favour.
