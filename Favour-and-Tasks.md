@@ -1,4 +1,4 @@
-Favour is a point system used by the event to upgrade your totems, and to purchase rewards that can be transferred to season 6. Favour is obtained by completing tasks, or as rewards for winning competitions. You lose 5% of your Favour on death. 
+Favour is a point system used by the event to upgrade your totems, and to purchase rewards that can be transferred to season 6. Favour is obtained by completing tasks, or as rewards for winning competitions. You lose 5% of your Favour on death. You can see your favour in the Player list, under a player's nametag, or by typing `/trigger GetFavour`. 
 # Favour Shop
 To access the favour shop, type `/trigger FavourShop`. The favour shop has 2 pages, totem upgrades and cosmetic items for Season 6. 
 ## Totem upgrades
