@@ -20,8 +20,8 @@ Each totem has 3 levels, and they will appear in the favour shop after you follo
 * Banner Pattern 'Thing': 1000 Favour
 * Banner Pattern 'Creeper': 1000 Favour
 * vSharpies' Head: 10000 Favour
-* Scorrpine's Head: 10000Favour
-* AlirQue's Head: 10000Favour
+* Scorrpine's Head: 10000 Favour
+* AlirQue's Head: 10000 Favour
 * TheDeathlyCow's Head: 10000 Favour
 # Totem tasks
 Each of the totems have one or more repeatable tasks you can complete for Favour. In order to complete the collection tasks, bring the items to the designated Totem Pole, find the button with a sign that says to turn in the task, hold the item in your hand, and press the button. Meaty Treats will clear 8 of any cooked meat from your inventory, but you must have at least 8 of a single type to turn it in. 'Cleaning up the Ocean' does not need to be manually turned in, and you can keep the junk. Below is a list of all of the totem tasks.
