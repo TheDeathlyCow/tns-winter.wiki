@@ -15,6 +15,7 @@ Fur armour provides warmth protection, and has the same armour stats as Chain Ar
 * 7 Fur => 1 Fur Leggings
 * 4 Fur => 1 Fur Boots
 ### Potions
+* 1 Water Bottle + 4 Azure Bluet => 1 Potion of Regeneration
 * 1 Water Bottle + 4 Cornflower => 1 Minor Potion of Fire Resistance
 * 1 Water Bottle + 4 Oxeye Daisy => Minor Potion of Absorption
 * 1 Water Bottle + 8 Sweetberry => Potion of Instant Health I
