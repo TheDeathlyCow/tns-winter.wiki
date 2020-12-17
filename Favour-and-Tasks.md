@@ -14,7 +14,7 @@ Each totem has 3 levels, and they will appear in the favour shop after you follo
 * Raven Totem: 1000; 1000 Favour
 * Polar Bear Totem: 750; 1000 Favour
 <br><br>
-### The cosmetic item costs:
+### Cosmetic item costs:
 * Custom name tag: 1000 Favour
 * Banner Pattern 'Skull': 1000 Favour
 * Banner Pattern 'Thing': 1000 Favour
