@@ -4,7 +4,7 @@ To access the favour shop, type `/trigger FavourShop`. The favour shop has 2 pag
 ### Totem upgrades
 Each totem has 3 levels, and they will appear in the favour shop after you follow that totem. This means initially, the shop will be empty. See the [Animal Totems](https://github.com/TheDeathlyCow/tns-winter/wiki/Animal-Totems) page for more information on what each animal totem level provides. 
 <br><br>
-The cost of each Totem upgrade level can be seen below:
+### The cost of each Totem upgrade level can be seen below:
 * Bee Totem: 100; 500 Favour
 * Fish Totem: 250; 500 Favour
 * Rabbit Totem: 250; 750 Favour
@@ -13,7 +13,7 @@ The cost of each Totem upgrade level can be seen below:
 * Raven Totem: 1000; 1000 Favour
 * Polar Bear Totem: 750; 1000 Favour
 <br><br>
-The cosmetic item costs:
+### The cosmetic item costs:
 * Custom name tag: 1000 Favour
 * Banner Pattern 'Skull': 1000 Favour
 * Banner Pattern 'Thing': 1000 Favour
