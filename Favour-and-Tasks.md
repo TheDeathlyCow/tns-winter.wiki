@@ -38,6 +38,12 @@ Each of the totems have one or more repeatable tasks you can complete for Favour
 * Cold Blue Marble (Raven): Bring 16 Blue Ice to the Raven Totem (+75 Favour).
 * Salmon Run (Polar Bear): Bring 16 Raw Salmon to the Polar Bear Totem (+20 Favour).
 # Hunting tasks
-Hunting tasks are not yet implemented.
+There are several one-off hunting tasks that can be completed for a decent amount of favour. They are listed below:
+* The Walking Dead: Kill 10 Zombies (+30 Favour)
+* The Walking Dead Season 100: Kill 100 Zombies (+500 Favour) [note: counter does not start until 'The Walking Dead' is completed, you must kill 110 zombies in total to get this task).
+* Got a Bone to Pick: Kill 25 Skeletons (+100 Favour)
+* Strayed too Far: Kill 25 Strays (+200 Favour)
+* Poor Charlotte: Kill 25 Spiders (+100 Favour)
+* Dementor's Kiss: Kill 4 Evokers or Frosty Evokers (+150 Favour)
 # Miscellaneous tasks
 Some of the other advancements grant favour. Crafting some items for the first time grant a small amount of favour, crossing the Mountains into the Frozen Forest and Glaciers also grants some favour. Completing [dungeons](https://github.com/TheDeathlyCow/tns-winter/wiki/Dungeons) grants a lot of favour.
