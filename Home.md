@@ -8,3 +8,6 @@ Welcome to the tns-winter wiki!
 * [Animal Totems](https://github.com/TheDeathlyCow/tns-winter/wiki/Animal-Totems)
 * [Favour and Tasks](https://github.com/TheDeathlyCow/tns-winter/wiki/Favour-and-Tasks)
 * [Dungeons](https://github.com/TheDeathlyCow/tns-winter/wiki/Dungeons)
+
+## Patch Notes
+Here you will find links to pages that log all the changes I make to the data pack post-launch, if any are needed.
