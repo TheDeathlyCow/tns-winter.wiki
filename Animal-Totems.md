@@ -1,4 +1,4 @@
-Animal totems are special abilities players can use once every 10-30 minutes for a small boost or power-up. Players can use their totem by running the command `/trigger AnimalTotem` after the "Your Totem is ready!" message appears in chat, or by double-tapping shift. If you have sneak set to "hold" in accessibility settings, use `/trigger ToggleSneak` to allow you to double-tap shift for activating animal totems. Each totem has 3 levels to it, and are upgraded using [Favour]()
+Animal totems are special abilities players can use once every 10-30 minutes for a small boost or power-up. Players can use their totem by running the command `/trigger AnimalTotem` after the "Your Totem is ready!" message appears in chat, or by double-tapping their sneak key. If you have sneak set to "hold" in accessibility settings, use `/trigger ToggleSneak` to allow you to double-tap shift for activating animal totems. Each totem has 3 levels to it, and are upgraded using [Favour]()
 
 
 
