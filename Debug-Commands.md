@@ -1,0 +1,8 @@
+If you have any questions, issues, or concerns at all, please ask TheDeathlyCow before using any of the commands. 
+
+## Warmth Settings
+The default value for warmth is 0. The minimum value is around -2000. To adjust or see a player's warmth, run the following command: `/scoreboard players [set/add/remove/get] [player name] warmth [value]`.
+## Totem Settings
+The best way to give someone a totem would be to just teleport them to the totem pole, coordinates are listed in the [Animal Totems](https://github.com/TheDeathlyCow/tns-winter/wiki/Animal-Totems) page. If you want to allow a player to use a totem (ie have the cooldown expire), run the command `/scoreboard players set [player name] TotemCooldown [value]`. If you want to adjust or see a player's totem level, run the command `/scoreboard players [set/add/remove/get] [player name] [Totem]TotemLevel [value]`. For example, to set Scorrpine's Bee Totem level to its max (2), use `/scoreboard players set Scorrpine BeeTotemLevel 2`.
+## Dungeon Settings
+If a player becomes stuck in the Snowflake dungeon, they should use the command `/trigger ExitSnowflake`. If a player becomes stuck in the Lost Station, teleport them inside the top floor (the coordinates `1040 66 -1408` will work), and have them walk to the door. If a dungeon breaks, and I am not available to fix it immediately, block up the area around the entrance with bedrock and send me a message. 
