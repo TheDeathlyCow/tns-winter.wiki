@@ -1,5 +1,7 @@
 Welcome to the tns-winter wiki!
 
+[Debug Commands (for admins)](https://github.com/TheDeathlyCow/tns-winter/wiki/Debug-Commands)
+
 ## Survival Guide
 * [Hypothermia](https://github.com/TheDeathlyCow/tns-winter/wiki/Hypothermia)
 * [Hunting and Fishing](https://github.com/TheDeathlyCow/tns-winter/wiki/Hunting-and-Fishing)
