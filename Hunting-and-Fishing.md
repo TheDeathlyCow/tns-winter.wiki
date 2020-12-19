@@ -2,7 +2,8 @@ This datapack makes several changes to animals and fishing that encourage huntin
 
 # Hunting
 ## Spawning
-Cows and pigs will not spawn anywhere in the map. Leather must instead be obtained by tanning fur in the crafting table by placing 2 fur into a shapeless crafting recipe.
+Cows and pigs will not spawn anywhere in the map. Leather must instead be obtained by tanning fur in the crafting table by placing 2 fur into a shapeless crafting recipe.<br><br>
+The Frozen Forest has many more animals than the other biomes. It is best to look there when hunting. 
 ## Loot tables
 In order for animals to drop most useful items, they must be killed by a player. These loot table changes often will be affected by the Luck attribute and status effect. More specific changes to animal loot tables are as follows:
 * Chickens drop more feather but have a 30% chance of dropping chicken meat. Otherwise, they will drop 1-3 bones. Chickens have a 3% chance of dropping an Animal Soul.
