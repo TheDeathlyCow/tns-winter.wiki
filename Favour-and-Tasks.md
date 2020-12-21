@@ -26,7 +26,7 @@ Each totem has 3 levels, and they will appear in the favour shop after you follo
 # Totem tasks
 Each of the totems have one or more repeatable tasks you can complete for Favour. In order to complete the collection tasks, bring the items to the designated Totem Pole, find the button with a sign that says to turn in the task, hold the item in your hand, and press the button. Meaty Treats will clear 8 of any cooked meat from your inventory, but you must have at least 8 of a single type to turn it in. 'Cleaning up the Ocean' does not need to be manually turned in, and you can keep the junk. Below is a list of all of the totem tasks.
 * Food for the Queen (Bee): Bring 8 Honey blocks to the Bee Totem (+75 Favour).
-* War Stingers (Bee): Bring 8 iron ingots to the Bee Totem (+30 Favour).
+* War Stingers (Bee): Bring 12 iron ingots to the Bee Totem (+20 Favour).
 * Cleaning up the Ocean (Fish): Catch 5 junk items (+50 Favour).
 * I'm Shiny! (Fish): Bring 8 Emeralds to the Fish Totem (+75 Favour).
 * Avid Reader (Rabbit): Bring 8 Bookshelves to the Rabbit Totem (+75 Favour).
