@@ -19,9 +19,8 @@ This totem has a 10-minute cooldown. It is found in the Lush Taiga at the coordi
 ### Totem of the Rabbit
 This totem has a 10-minute cooldown. It is found in the Lush Taiga at the coordinates `-1232 94 675`.
 * Level 1: Gives the player jump boost 2 and speed 3 for one minute. Gives all entities within 30 blocks (except the player using the totem) glowing for one minute.
-* Level 2: Gives the player jump boost 2 and speed 3 for one minute. Gives all entities within 30 blocks (except the player using the totem) glowing for one minute. Gives the player an enchanted book, enchanted with 10 levels of experience. This does not cost the player any experience points.
-* Level 3: Gives the player jump boost 2 and speed 3 for one minute. Gives all entities within 30 blocks (except the player using the totem) glowing for one minute. Gives the player an enchanted book, enchanted with 25 levels of experience. This does not cost the player any experience points.
-
+* Level 2: Gives the player jump boost 2 and speed 3 for one minute. Gives all entities within 30 blocks (except the player using the totem) glowing for one minute. If the player has 3 levels of experience, gives the player an enchanted book, enchanted with 10 levels of experience and takes 3 levels of experience. 
+* Level 3: Gives the player jump boost 2 and speed 3 for one minute. Gives all entities within 30 blocks (except the player using the totem) glowing for one minute. If the player has 5 levels of experience, gives the player an enchanted book, enchanted with 25 levels of experience and takes 5 levels of experience. 
 ### Totem of the Fox
 This totem has a 10-minute cooldown. It is found in the Frozen Forest at the coordinates `183 106 -409`.
 * Level 1: Gives the player speed 3 for one minute and invisibility 1 for 30 seconds.  
