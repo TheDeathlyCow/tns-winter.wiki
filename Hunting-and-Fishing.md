@@ -9,7 +9,7 @@ In order for animals to drop most useful items, they must be killed by a player.
 * Chickens drop more feather but have a 30% chance of dropping chicken meat. Otherwise, they will drop 1-3 bones. Chickens have a 3% chance of dropping an Animal Soul.
 * Cod and Salmon have a 1% chance of dropping an animal soul, in addition to their regular drops.
 * Foxes will drop either 1 Fox Meat (renamed Porkchop) or 1-2 Fur. Foxes have a 7% chance of dropping an Animal Soul.
-* Polar Bears will drop 2-3 Polar Beat Meat (renamed Beef) and 1-4 Fur. Polar Bears have a 12% chance of dropping an Animal Soul.
+* Polar Bears will drop 2-3 Polar Beat Meat (renamed Beef) and 0-3 Fur. Polar Bears have a 12% chance of dropping an Animal Soul.
 * Rabbits will drop 1-2 Fur in place of Rabbit Hide and they have a 7% chance of dropping an animal soul, in addition to their regular drops.
 * Sheep will drop 0-1 mutton and have a 3% chance of dropping an Animal Soul. They will also drop their wool.
 * Squid have a 3% chance of dropping an animal soul, in addition to their regular drops.
