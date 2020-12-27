@@ -16,3 +16,4 @@ There are some other changes made to survival.
 * Magma blocks can be crafted by placing 2 lava buckets and 2 cobblestone in 2x2 checkerboard pattern.
 * Soul sand can be crafted by surrounding an animal soul or nether star with 8 sand.
 * Soul soil can be crafted by surrounding an animal soul or nether star with 8 dirt.
+* Any wool can be combined shapelessly with white dye to produce white wool. 
